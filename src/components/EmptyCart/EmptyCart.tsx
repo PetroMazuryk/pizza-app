@@ -11,9 +11,9 @@ const EmptyCart: React.FC = () => {
         <h2 className={scss.cartTitle}>Ваша корзина пуста</h2>
 
         <p className={scss.cartText}>
-          Ймовірно, що Ви досі не замовили піцу.
+          Схоже, ви ще не замовляли піцу.
           <br />
-          Для того, щоб замовити піцу, перейдіть на главну сторінку.
+          Щоб зробити замовлення, перейдіть на головну сторінку.
         </p>
 
         <img className={scss.cartImg} src={emptyImg} alt="Empty cart" />
